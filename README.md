@@ -1,6 +1,6 @@
 # Banned Players Dashboard
 
-Local web dashboard for managing banned-player lists with ScratchAttach cloud storage for project 1335048080.
+Local web dashboard for managing banned-player lists with ScratchAttach cloud storage for project.
 
 ## Included
 
